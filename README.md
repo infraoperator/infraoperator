@@ -1,16 +1,37 @@
-## Hi there 👋
+Cloud Architect • Developer  
 
-<!--
-**infraoperator/infraoperator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design and operate cloud infrastructure that is scalable, secure, and built to last.  
+My focus is on systems that are automated, observable, and resilient by default.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+### ☁️ Cloud Architecture
+- AWS & GCP platform design
+- Network architecture, segmentation, and HA
+- Cost-aware, production-ready systems
+
+### 🧱 Infrastructure as Code
+- Terraform & CloudFormation
+- Modular, repeatable environments
+- State management and environment parity
+
+### 🔁 Automation & CI/CD
+- GitHub Actions pipelines
+- Infrastructure deployment automation
+- Secure secrets and promotion-based releases
+
+### 🧑‍💻 Development
+- Python & Bash for automation
+- API integrations and tooling
+- Building systems that reduce manual work
+
+### 🔐 Security & Reliability
+- IAM design and least privilege
+- Logging, monitoring, and auditability
+- Failure-aware system design
+
+---
+
+> Infrastructure should be invisible when it works — and obvious when it doesn’t.
